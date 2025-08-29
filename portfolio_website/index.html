@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio Website</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">My Website</div>
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-item">Home</a></li>
+        <li><a href="#profile" class="nav-item">Our Profile</a></li>
+        <li><a href="#portfolio" class="nav-item">Portfolio</a></li>
+        <li><a href="#contact" class="nav-item">Message Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home / Banner -->
+  <main>
+    <section id="home" class="banner">
+      <div class="banner-text">
+        <h1 id="welcome-text">Hi, Welcome To Website</h1>
+        <p>Ini adalah website latihan pertama.</p>
+      </div>
+      <div class="banner-image">
+        <img src="assets/banner-placeholder.png" alt="banner placeholder">
+      </div>
+    </section>
+
+    <!-- Our Headquarter / Profile preview -->
+    <section id="profile" class="profile">
+      <h2>Our Profile</h2>
+      <div class="profile-grid">
+        <div class="profile-photo">
+          <img src="assets/profile-placeholder.png" alt="company photo">
+        </div>
+        <div class="profile-content">
+          <h3>About The Company</h3>
+          <p><strong>CV. RAV Design Hub</strong> adalah perusahaan contoh yang bergerak di bidang desain dan manufaktur. Kami berfokus pada peningkatan efisiensi melalui pemanfaatan sistem digital.</p>
+          <h4>Vision</h4>
+          <p>Menjadi perusahaan terkemuka dalam solusi desain manufaktur berbasis teknologi.</p>
+          <h4>Mission</h4>
+          <ul>
+            <li>Menyediakan solusi desain berkualitas.</li>
+            <li>Meningkatkan efisiensi manufaktur klien.</li>
+            <li>Mengadopsi praktik terbaik teknologi web.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Headquarters (mockup circles) -->
+    <section class="headquarters">
+      <h2>Our Headquarter</h2>
+      <div class="cities">
+        <div class="city">
+          <div class="circle"></div>
+          <p>Jakarta</p>
+        </div>
+        <div class="city">
+          <div class="circle"></div>
+          <p>Bandung</p>
+        </div>
+        <div class="city">
+          <div class="circle"></div>
+          <p>Surabaya</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="portfolio">
+      <h2>Portfolio</h2>
+      <p class="portfolio-intro">Contoh proyek dan hasil kerja.</p>
+      <div class="portfolio-grid">
+        <div class="card">Project 1</div>
+        <div class="card">Project 2</div>
+        <div class="card">Project 3</div>
+      </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact" class="contact">
+      <h2>Message Us</h2>
+      <div class="contact-wrapper">
+        <form id="messageForm" class="message-form" novalidate>
+          <label for="name">Nama:</label>
+          <input type="text" id="name" placeholder="Masukkan nama" required>
+
+          <label for="birthdate">Tanggal Lahir:</label>
+          <input type="date" id="birthdate" required>
+
+          <label for="gender">Jenis Kelamin:</label>
+          <select id="gender" required>
+            <option value="">-- Pilih --</option>
+            <option value="Laki-Laki">Laki-Laki</option>
+            <option value="Perempuan">Perempuan</option>
+          </select>
+
+          <label for="message">Pesan:</label>
+          <textarea id="message" placeholder="Tulis pesan..." rows="5" required></textarea>
+
+          <button type="submit" id="submitBtn">Submit</button>
+        </form>
+
+        <!-- Output box -->
+        <div id="output" class="output-box" aria-live="polite">
+          <p>Hasil pengisian akan muncul di sini setelah submit.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created by You • Demo Portfolio</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
